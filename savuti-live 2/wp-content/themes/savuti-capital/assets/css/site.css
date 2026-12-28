@@ -2554,3 +2554,27 @@ section[id] {
   .sc-head__note,
   .sc-pagehead__note { font-size: 14px; padding-left: 16px; }
 }
+
+/* Leadership Team: six people, aligned rows, consistent photo framing (Dec 2026) */
+.sc-team-strip{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:auto}
+.sc-team-strip>li{display:grid;grid-row:span 4;grid-template-rows:subgrid}
+.sc-team-strip__item{grid-row:span 4;grid-template-rows:subgrid;align-content:start}
+.sc-team-strip a span.sc-team-strip__cta{align-self:end}
+@media (max-width:1199px){.sc-team-strip{column-gap:12px}.sc-team-strip strong{font-size:15px}}
+@media (max-width:960px){.sc-team-strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.sc-team-strip__photo img{transform-origin:0 0;transform:translate(var(--tx,0),var(--ty,0)) scale(var(--s,1))}
+.sc-team-strip__item:hover img{transform:translate(var(--tx,0),var(--ty,0)) scale(calc(var(--s,1)*1.03))}
+.sc-person__photo{position:relative}
+.sc-person__photo img{position:absolute;max-width:none;width:auto;aspect-ratio:1/1;object-fit:fill;left:var(--l,-12.5%);top:var(--t,0);height:var(--h,100%)}
+.sc-team-strip__photo img[src*="ben-scales-"]{--tx:-1.25%;--ty:-0.08%;--s:1.025}
+.sc-team-strip__photo img[src*="david-chiene-"]{--tx:-0.80%;--ty:0%;--s:1.008}
+.sc-team-strip__photo img[src*="reuben-maltby-"]{--tx:0%;--ty:0%;--s:1}
+.sc-team-strip__photo img[src*="martine-van-oosterum-"]{--tx:0%;--ty:0%;--s:1}
+.sc-team-strip__photo img[src*="nicolas-firzli-"]{--tx:-3.33%;--ty:-0.89%;--s:1.059}
+.sc-team-strip__photo img[src*="matt-anstead-"]{--tx:0%;--ty:0%;--s:1}
+.sc-person__photo img[src*="ben-scales-"]{--l:-14.06%;--t:-2.22%;--h:102.5%}
+.sc-person__photo img[src*="david-chiene-"]{--l:-18.4%;--t:0%;--h:100.8%}
+.sc-person__photo img[src*="reuben-maltby-"]{--l:-2.68%;--t:0%;--h:100%}
+.sc-person__photo img[src*="martine-van-oosterum-"]{--l:-12.05%;--t:0%;--h:100%}
+.sc-person__photo img[src*="nicolas-firzli-"]{--l:-16.66%;--t:-3.03%;--h:105.9%}
+.sc-person__photo img[src*="matt-anstead-"]{--l:-18.75%;--t:0%;--h:100%}
