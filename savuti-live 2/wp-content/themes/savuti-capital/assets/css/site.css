@@ -2561,7 +2561,7 @@ section[id] {
 .sc-team-strip__item{grid-row:span 4;grid-template-rows:subgrid;align-content:start}
 .sc-team-strip a span.sc-team-strip__cta{align-self:end}
 @media (max-width:1199px){.sc-team-strip{column-gap:12px}.sc-team-strip strong{font-size:15px}}
-@media (max-width:960px){.sc-team-strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){.sc-team-strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .sc-team-strip__photo img{transform-origin:0 0;transform:translate(var(--tx,0),var(--ty,0)) scale(var(--s,1))}
 .sc-team-strip__item:hover img{transform:translate(var(--tx,0),var(--ty,0)) scale(calc(var(--s,1)*1.03))}
 .sc-person__photo{position:relative}
